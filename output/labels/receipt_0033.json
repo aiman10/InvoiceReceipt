@@ -1,0 +1,44 @@
+{
+  "invoice_number": "TKT-20260510-1079",
+  "date": "2026-05-10",
+  "seller_name": "ZEB",
+  "category": "Groceries",
+  "items": [
+    {
+      "description": "Brood bruin",
+      "quantity": 1,
+      "price": 2.61
+    },
+    {
+      "description": "Allesreiniger",
+      "quantity": 1,
+      "price": 3.3
+    },
+    {
+      "description": "Koffie bonen 500g",
+      "quantity": 1,
+      "price": 9.37
+    },
+    {
+      "description": "Notitieboek A5",
+      "quantity": 1,
+      "price": 2.6
+    },
+    {
+      "description": "Tandpasta",
+      "quantity": 4,
+      "price": 3.1
+    },
+    {
+      "description": "Kattensnoep",
+      "quantity": 3,
+      "price": 2.51
+    },
+    {
+      "description": "Batterijen AA 4st",
+      "quantity": 1,
+      "price": 5.78
+    }
+  ],
+  "total": 50.95
+}

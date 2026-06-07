@@ -1,0 +1,14 @@
+{
+  "invoice_number": "INV-20260520-3912",
+  "date": "2026-05-20",
+  "seller_name": "ADOBE",
+  "category": "Subscriptions",
+  "items": [
+    {
+      "description": "Disney+ Standard",
+      "quantity": 1,
+      "price": 8.99
+    }
+  ],
+  "total": 10.88
+}

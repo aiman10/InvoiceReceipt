@@ -1,0 +1,19 @@
+{
+  "invoice_number": "TKT-20260517-8042",
+  "date": "2026-05-17",
+  "seller_name": "PIZZERIA NAPOLI",
+  "category": "Dining",
+  "items": [
+    {
+      "description": "Jupiler 25cl",
+      "quantity": 1,
+      "price": 2.94
+    },
+    {
+      "description": "Salade Caesar",
+      "quantity": 1,
+      "price": 12.37
+    }
+  ],
+  "total": 17.41
+}

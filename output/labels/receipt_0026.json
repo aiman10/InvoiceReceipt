@@ -1,0 +1,24 @@
+{
+  "invoice_number": "TKT-20260125-6866",
+  "date": "2026-01-25",
+  "seller_name": "MC DONALD'S",
+  "category": "Dining",
+  "items": [
+    {
+      "description": "Croissant + koffie",
+      "quantity": 1,
+      "price": 5.41
+    },
+    {
+      "description": "Tiramisu",
+      "quantity": 1,
+      "price": 7.37
+    },
+    {
+      "description": "Moules-frites",
+      "quantity": 1,
+      "price": 21.57
+    }
+  ],
+  "total": 38.47
+}

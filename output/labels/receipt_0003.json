@@ -1,0 +1,39 @@
+{
+  "invoice_number": "TKT-20260309-1040",
+  "date": "2026-03-09",
+  "seller_name": "SUBWAY",
+  "category": "Dining",
+  "items": [
+    {
+      "description": "Croissant + koffie",
+      "quantity": 1,
+      "price": 5.22
+    },
+    {
+      "description": "Salade Caesar",
+      "quantity": 1,
+      "price": 11.79
+    },
+    {
+      "description": "Pizza Margherita",
+      "quantity": 1,
+      "price": 14.16
+    },
+    {
+      "description": "Sushi set 8st",
+      "quantity": 1,
+      "price": 12.66
+    },
+    {
+      "description": "Dessert du jour",
+      "quantity": 1,
+      "price": 5.98
+    },
+    {
+      "description": "Tiramisu",
+      "quantity": 1,
+      "price": 6.06
+    }
+  ],
+  "total": 62.57
+}

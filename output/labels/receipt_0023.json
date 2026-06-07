@@ -1,0 +1,24 @@
+{
+  "invoice_number": "TKT-20260303-7622",
+  "date": "2026-03-03",
+  "seller_name": "BURGER KING",
+  "category": "Dining",
+  "items": [
+    {
+      "description": "Hamburger BBQ",
+      "quantity": 1,
+      "price": 11.81
+    },
+    {
+      "description": "Kip curry",
+      "quantity": 1,
+      "price": 13.53
+    },
+    {
+      "description": "Tiramisu",
+      "quantity": 1,
+      "price": 5.02
+    }
+  ],
+  "total": 34.0
+}

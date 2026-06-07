@@ -1,0 +1,19 @@
+{
+  "invoice_number": "TKT-20260226-6326",
+  "date": "2026-02-26",
+  "seller_name": "FRITERIE DU MIDI",
+  "category": "Dining",
+  "items": [
+    {
+      "description": "Pannenkoek + suiker",
+      "quantity": 1,
+      "price": 5.63
+    },
+    {
+      "description": "Spa water 33cl",
+      "quantity": 1,
+      "price": 2.56
+    }
+  ],
+  "total": 9.17
+}

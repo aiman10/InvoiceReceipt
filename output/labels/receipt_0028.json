@@ -1,0 +1,14 @@
+{
+  "invoice_number": "PAY-20260426-4941",
+  "date": "2026-04-26",
+  "seller_name": "LUKOIL",
+  "category": "Fuel",
+  "items": [
+    {
+      "description": "Euro 95 E10 52.726L @ 1.772/L",
+      "quantity": 1,
+      "price": 93.43
+    }
+  ],
+  "total": 113.05
+}

@@ -1,0 +1,29 @@
+{
+  "invoice_number": "MED-20260503-9032",
+  "date": "2026-05-03",
+  "seller_name": "APOTHEEK DE LINDE",
+  "category": "Healthcare",
+  "items": [
+    {
+      "description": "Tandartsbezoek controle",
+      "quantity": 1,
+      "price": 31.88
+    },
+    {
+      "description": "Vitamine C 1000mg 60st",
+      "quantity": 1,
+      "price": 12.03
+    },
+    {
+      "description": "Zonnebrand SPF50 200ml",
+      "quantity": 1,
+      "price": 12.53
+    },
+    {
+      "description": "Omega-3 90 capsules",
+      "quantity": 1,
+      "price": 13.28
+    }
+  ],
+  "total": 71.99
+}

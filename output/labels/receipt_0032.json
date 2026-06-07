@@ -1,0 +1,29 @@
+{
+  "invoice_number": "TKT-20260130-9869",
+  "date": "2026-01-30",
+  "seller_name": "EXKI",
+  "category": "Dining",
+  "items": [
+    {
+      "description": "Brood met beleg",
+      "quantity": 1,
+      "price": 6.68
+    },
+    {
+      "description": "Broodje kebab",
+      "quantity": 1,
+      "price": 7.11
+    },
+    {
+      "description": "Salade Caesar",
+      "quantity": 1,
+      "price": 10.56
+    },
+    {
+      "description": "Kip curry",
+      "quantity": 1,
+      "price": 12.08
+    }
+  ],
+  "total": 40.8
+}

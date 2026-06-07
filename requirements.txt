@@ -1,0 +1,36 @@
+# ----------------------------------------------------------------------------
+# SnapReceipt backend dependencies
+# Install everything at once with:  pip install -r requirements.txt
+#
+# NOTE: torch is listed without a version. For GPU (CUDA) acceleration install
+# the matching CUDA build first from https://pytorch.org/get-started/locally/
+# (e.g. pip install torch --index-url https://download.pytorch.org/whl/cu124),
+# then run this file. Otherwise a CPU-only torch will be installed.
+# ----------------------------------------------------------------------------
+
+# --- Core web framework (used by all four services) ---
+fastapi
+uvicorn
+
+# --- Receipt extraction: server.py, main.py (Donut OCR + zero-shot classifier) ---
+pillow
+torch
+transformers
+sentencepiece
+python-multipart
+
+# --- Budget forecasting: budget_forecasting.py (Chronos-2 time series) ---
+chronos-forecasting
+pandas
+pyarrow
+
+# --- Anomaly detection: anomaly_detection.py (MOMENT time series) ---
+momentfm
+numpy
+
+# --- Chat assistant: chat_assistant.py (Qwen2.5-3B-Instruct) ---
+accelerate
+
+# --- Synthetic data generator: generate_receipts.py (uploads to Supabase) ---
+supabase
+python-dotenv

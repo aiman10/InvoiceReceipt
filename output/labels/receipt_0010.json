@@ -1,0 +1,24 @@
+{
+  "invoice_number": "TKT-20260302-1193",
+  "date": "2026-03-02",
+  "seller_name": "BRASSERIE DU PARC",
+  "category": "Dining",
+  "items": [
+    {
+      "description": "Salade Caesar",
+      "quantity": 1,
+      "price": 9.61
+    },
+    {
+      "description": "Hamburger BBQ",
+      "quantity": 1,
+      "price": 14.42
+    },
+    {
+      "description": "Koffie",
+      "quantity": 1,
+      "price": 3.27
+    }
+  ],
+  "total": 30.58
+}

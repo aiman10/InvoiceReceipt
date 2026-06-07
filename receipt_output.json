@@ -1,0 +1,114 @@
+{
+  "merchant_name": "ALLIANZ BELGIQUE",
+  "date": "2026-05-23",
+  "total_amount": 159.84,
+  "tax": 0.0,
+  "category": "Healthcare",
+  "classification": {
+    "category": "Healthcare",
+    "confidence": 0.2864,
+    "model": "MoritzLaurer/deberta-v3-large-zeroshot-v2.0",
+    "input_text": "Store: ALLIANZ BELGIQUE. Items purchased: Hospitalisatieverzekering.",
+    "all_scores": [
+      {
+        "label": "Healthcare",
+        "score": 0.2864
+      },
+      {
+        "label": "Accommodation",
+        "score": 0.2819
+      },
+      {
+        "label": "Shopping",
+        "score": 0.2757
+      },
+      {
+        "label": "Travel",
+        "score": 0.0508
+      },
+      {
+        "label": "Insurance",
+        "score": 0.0348
+      },
+      {
+        "label": "Other",
+        "score": 0.0236
+      },
+      {
+        "label": "Utilities",
+        "score": 0.0103
+      },
+      {
+        "label": "Business Meals",
+        "score": 0.006
+      },
+      {
+        "label": "Subscriptions",
+        "score": 0.0049
+      },
+      {
+        "label": "Dining",
+        "score": 0.0048
+      },
+      {
+        "label": "Home & Garden",
+        "score": 0.0048
+      },
+      {
+        "label": "Gifts & Donations",
+        "score": 0.0045
+      },
+      {
+        "label": "Office Supplies",
+        "score": 0.0019
+      },
+      {
+        "label": "Office",
+        "score": 0.0015
+      },
+      {
+        "label": "Clothing",
+        "score": 0.0014
+      },
+      {
+        "label": "Groceries",
+        "score": 0.0013
+      },
+      {
+        "label": "Taxes & Fees",
+        "score": 0.001
+      },
+      {
+        "label": "Pet Care",
+        "score": 0.0009
+      },
+      {
+        "label": "Electronics",
+        "score": 0.0009
+      },
+      {
+        "label": "Education",
+        "score": 0.0008
+      },
+      {
+        "label": "Entertainment",
+        "score": 0.0006
+      },
+      {
+        "label": "Fuel",
+        "score": 0.0006
+      },
+      {
+        "label": "Hobbies & Sports",
+        "score": 0.0006
+      }
+    ]
+  },
+  "items": [
+    {
+      "description": "Hospitalisatieverzekering",
+      "quantity": 1,
+      "price": 90.72
+    }
+  ]
+}

@@ -21,6 +21,9 @@ env/
 # Claude local settings
 .claude/settings.local.json
 
+# Generated output
+output/
+
 # OS
 .DS_Store
 Thumbs.db
